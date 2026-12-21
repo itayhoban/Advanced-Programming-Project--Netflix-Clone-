@@ -70,4 +70,4 @@ This project is where client-server architecture stopped being theory for me: de
 
 Itay Hoban, B.Sc. Computer Science, Bar-Ilan University (2026). GitHub: https://github.com/itayhoban
 
-Portfolio: https://muse.ai/s/portfolio-te6xjfxnwm3rxz/dhUL9T3Ulbj8ZJw1utGBcOKAR01xxrSFkW3egKpcONk
+Portfolio: https://itayhoban.github.io/
